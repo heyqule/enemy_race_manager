@@ -86,7 +86,7 @@ local can_perform_attack = function(force_name)
     local can_perform = storage.is_multi_planets_game and 
            Config.interplanetary_raid_enable()
     
-    if force_name then
+    if can_perform and force_name then
         can_perform = check_home_planet_attacked(force_name)
     end
     
