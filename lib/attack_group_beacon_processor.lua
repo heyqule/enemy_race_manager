@@ -991,7 +991,10 @@ AttackGroupBeaconProcessor.pick_spawn_location = function(surface, source_force,
     end
 
     -- Last resort
-    if rc_entity == nil and use_fallback == true and halt_cron == true then
+    if rc_entity == nil and 
+       use_fallback == true and 
+       halt_cron == true 
+    then
         rc_entity = cache.last_resort_spawner
         if rc_entity == nil or rc_entity.valid == false then
             cache.bypass_scanner = true
@@ -1013,6 +1016,10 @@ AttackGroupBeaconProcessor.pick_spawn_location = function(surface, source_force,
             end
         end
         cache.updated = game.tick
+    end
+    
+    if rc_entity and rc_entity.valid == false then
+        return nil, false
     end
 
     return rc_entity, halt_cron
@@ -1096,7 +1103,8 @@ AttackGroupBeaconProcessor.pick_new_attack_beacon = function(surface, source_for
         i = i + 1
         key, value = get_beacon_node(beacon_data, key)
     end
-    if entity_data then
+    
+    if entity_data and entity_data.valid then
         return entity_data
     end
 
