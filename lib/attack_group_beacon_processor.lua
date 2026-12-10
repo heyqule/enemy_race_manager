@@ -1017,10 +1017,6 @@ AttackGroupBeaconProcessor.pick_spawn_location = function(surface, source_force,
         end
         cache.updated = game.tick
     end
-    
-    if rc_entity and rc_entity.valid == false then
-        return nil, false
-    end
 
     return rc_entity, halt_cron
 end
@@ -1104,7 +1100,7 @@ AttackGroupBeaconProcessor.pick_new_attack_beacon = function(surface, source_for
         key, value = get_beacon_node(beacon_data, key)
     end
     
-    if entity_data and entity_data.valid then
+    if entity_data and entity_data.beacon and entity_data.beacon.valid then
         return entity_data
     end
 
