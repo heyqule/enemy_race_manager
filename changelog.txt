@@ -1,9 +1,19 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.1.15
+Date: 2026-12-18
+
+  Changes:
+    - Fixed 2.1.14 changelog as it was not reflecting the correct change.
+    
+  Bugfixes:
+    - Fixed an issue when pick spawn location picks an invalid spawn beacon.
+
+---------------------------------------------------------------------------------------------------
 Version: 2.1.14
 Date: 2026-12-12
 
   Bugfixes:
-    - Fixed an issue when pick_spawn_location picks an invalid spawn beacon.
+    - Fixed an issue when pick attack location picks an invalid spawn beacon.
 
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.13

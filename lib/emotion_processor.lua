@@ -118,7 +118,7 @@ local get_beacon_positions = function(data)
             local spawn_beacon = AttackGroupBeaconProcessor.pick_spawn_location(surface, force, attack_beacon)
             if spawn_beacon then
                 spawn_position = spawn_beacon.position
-            end                
+            end
         end
     end
 
